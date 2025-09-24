@@ -1,0 +1,13 @@
+Expectation,Dataset,Pass %
+expect_column_values_to_be_unique,Bad Schema,100.0
+expect_column_values_to_not_be_null,Bad Schema,66.66666666666667
+expect_column_values_to_not_be_null,Bad Schema,100.0
+expect_column_values_to_match_regex,Bad Schema,100.0
+expect_column_values_to_be_unique,Bad Schema,100.0
+expect_column_values_to_match_regex,Bad Schema,0.0
+expect_column_values_to_be_unique,Good Schema,100.0
+expect_column_values_to_not_be_null,Good Schema,100.0
+expect_column_values_to_not_be_null,Good Schema,100.0
+expect_column_values_to_match_regex,Good Schema,100.0
+expect_column_values_to_be_unique,Good Schema,100.0
+expect_column_values_to_match_regex,Good Schema,100.0
